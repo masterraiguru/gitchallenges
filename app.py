@@ -1,7 +1,7 @@
 marks = int(input("Enter your marks (0-100): "))
 
 # Outer condition: Check if marks are valid
-if 0 <= marks <= 110:
+if 0 <= marks <= 150:
     # Inner condition: Determine grade based on score
     if marks >= 90:
         print("Grade: A (Excellent)")
